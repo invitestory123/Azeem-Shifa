@@ -5,9 +5,23 @@ import { nitro } from "nitro/vite";
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  plugins: [tanstackStart({ server: { entry: "server" } }), viteReact(), tailwindcss(), nitro()],
+  plugins: [
+    tanstackStart({
+      server: { entry: "server" },
+      prerender: {
+        enabled: true,
+        crawlLinks: false,
+      },
+    }),
+    viteReact(),
+    tailwindcss(),
+    nitro({
+      output: {
+        publicDir: "dist",
+      },
+    }),
+  ],
   resolve: {
     tsconfigPaths: true,
   },
 });
-
