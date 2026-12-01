@@ -104,7 +104,7 @@ export function WeddingFooter() {
         <p className="mt-6 text-sm leading-relaxed text-foreground/80">
           Contact:{" "}
           <a
-            href={`tel:+91${venue.contact}`}
+            href={`tel:${venue.contactTel}`}
             className="underline decoration-primary/40 underline-offset-4 hover:text-primary"
           >
             {venue.contact}

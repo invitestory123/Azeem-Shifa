@@ -65,7 +65,8 @@ export const venue = {
   name: "Nindura",
   address: "Colonel Ganj, Gonda, (U.P.) 271502",
   shortPlace: "Nindura, Gonda (U.P.)",
-  contact: "7393947968",
+  contact: "+91 85828 35893",
+  contactTel: "+918582835893",
   mapsUrl: "https://maps.app.goo.gl/bc9Vc1MS86st3H2i7",
   embedUrl: "https://www.google.com/maps?q=27.1842346,81.6908569&z=16&output=embed",
 };

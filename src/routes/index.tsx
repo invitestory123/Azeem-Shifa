@@ -183,7 +183,7 @@ function Invitation() {
               <div className="mt-4 flex items-center gap-2.5 text-base text-foreground/90">
                 <Phone className="h-5 w-5 shrink-0 text-primary" />
                 <a
-                  href={`tel:+91${venue.contact}`}
+                  href={`tel:${venue.contactTel}`}
                   className="underline decoration-primary/40 underline-offset-4 hover:text-primary"
                 >
                   Contact No.: {venue.contact}
