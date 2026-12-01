@@ -23,16 +23,37 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Join Mohd. Azeem Khan & Shifa Khan in Nindura, Colonel Ganj, Gonda (U.P.). Barat, Nikah, and Bidai (Rukhsati) programme, countdown, venue location, and calendar invite.",
+          "With the blessings of our families, join us for the Barat & Nikah on 18 Dec 2026 and Bidai (Rukhsati) on 19 Dec 2026 at Nindura, Colonel Ganj, Gonda (U.P.).",
       },
       { property: "og:title", content: "Mohd. Azeem Khan & Shifa Khan | Wedding Invitation" },
       {
         property: "og:description",
         content:
-          "Wedding celebration on 18–19 December 2026 at Nindura, Colonel Ganj, Gonda (U.P.). All ceremony details and venue map in one place.",
+          "With the blessings of our families, join us for the Barat & Nikah on 18 Dec 2026 and Bidai (Rukhsati) on 19 Dec 2026 at Nindura, Colonel Ganj, Gonda (U.P.).",
+      },
+      {
+        property: "og:image",
+        content: "https://media.invitestory.in/seashell-vows/src/assets/hero-arch.jpg",
+      },
+      { property: "og:image:type", content: "image/jpeg" },
+      { property: "og:image:width", content: "1024" },
+      { property: "og:image:height", content: "1536" },
+      {
+        property: "og:image:alt",
+        content: "Mohd. Azeem Khan and Shifa Khan wedding invitation artwork",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Mohd. Azeem Khan & Shifa Khan | Wedding Invitation" },
+      {
+        name: "twitter:description",
+        content:
+          "With the blessings of our families, join us for the Barat & Nikah on 18 Dec 2026 and Bidai (Rukhsati) on 19 Dec 2026 at Nindura, Colonel Ganj, Gonda (U.P.).",
+      },
+      {
+        name: "twitter:image",
+        content: "https://media.invitestory.in/seashell-vows/src/assets/hero-arch.jpg",
+      },
     ],
   }),
   component: Invitation,
